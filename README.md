@@ -29,7 +29,7 @@ The 2.0 previews replace the re-themed native pages with a dedicated Studio inte
 - Native **Music DSP** editor: music folder, effect-specific Gain/DynAmp/Compressor controls with presets, VST/Winamp discovery, generic effect parameters, and BASS test playback with gain, DynAmp, compressor, and VST plugins (invalid DLLs are skipped).
 - **TV** page shows TV Server, service, and database status, read-only counts and detail lists for channels, groups, recordings, schedules, and cards from the TV Server business layer, plus a 12-hour current/next EPG overview for TV and radio channels, and opens SetupTv or the TV Server folder.
 - **Plugins** page lists plugins with their own configuration window and opens the selected plugin directly through an isolated helper; classic configuration remains the fallback.
-- **System und Laufwerke** page: Autoplay options, CD/DVD speed tables, and system checks with MPTray autostart and Media Center service status.
+- **System and drives** page: Autoplay options, CD/DVD speed tables, and system checks with MPTray autostart and Media Center service status.
 - **Virtual drive**: detects Daemon Tools installations, browses for the program, edits extensions and drive number, checks the configured path, and stores everything in the `daemon` section.
 - **Plugin data** page provides forms for Trakt, OnlineVideos, plugin sorting, plugin windows, menu entries, IMDb+, Last.fm, FFDShow, mpSettings, and configurator state.
 - Codec and renderer lists come from MediaPortal's filter helper; the button next to each filter opens its real DirectShow property pages.
